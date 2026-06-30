@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PhysioAssist AI</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-light">
+    <div class="container py-5" style="max-width: 720px">
+      <h1 class="mb-4">PhysioAssist AI</h1>
+
+      <div class="mb-3">
+        <label for="question" class="form-label">Your question</label>
+        <textarea
+          id="question"
+          class="form-control"
+          rows="4"
+          placeholder="Ask a physiotherapy question..."
+        ></textarea>
+      </div>
+
+      <button id="ask-btn" class="btn btn-primary mb-4">Ask</button>
+
+      <div id="response-card" class="card d-none">
+        <div class="card-header">Response</div>
+        <div class="card-body">
+          <pre id="response-body" class="mb-0" style="white-space: pre-wrap"></pre>
+        </div>
+      </div>
+
+      <div id="error-alert" class="alert alert-danger d-none mt-3" role="alert"></div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
